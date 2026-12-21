@@ -144,6 +144,7 @@ const UI = {
     date: '日期',
     credit: '署名',
     authors: '作者',
+    source: '来源',
     pictureInfo: '图片信息',
     colon: '：',
     viewPrefix: '查看：',
@@ -162,6 +163,7 @@ const UI = {
     next: '下一张',
     nextTitle: '下一张 (→)',
     fatal: '作品清单加载失败，请稍后刷新重试。',
+    disclaimer: '数据来源：NASA APOD；本站为非官方个人项目，未获 NASA 背书。',
   },
   en: {
     pageTitle: 'NASA APOD',
@@ -178,6 +180,7 @@ const UI = {
     date: 'Date',
     credit: 'Credit',
     authors: 'Authors',
+    source: 'Source',
     pictureInfo: 'Picture details',
     colon: ': ',
     viewPrefix: 'View ',
@@ -196,6 +199,7 @@ const UI = {
     next: 'Next',
     nextTitle: 'Next (→)',
     fatal: 'Could not load the gallery. Please refresh and try again.',
+    disclaimer: 'Source: NASA APOD. Unofficial personal project; not endorsed by NASA.',
   },
 } satisfies Record<Locale, Record<string, string>>;
 
@@ -458,6 +462,22 @@ function renderText(picture: Picture, index: number): void {
     dt.textContent = `${label}${ui('colon')}`;
     const dd = document.createElement('dd');
     dd.textContent = value;
+    item.append(dt, dd);
+    els.infoMeta.append(item);
+  }
+  if (/^https?:\/\//i.test(picture.permalink)) {
+    const item = document.createElement('div');
+    item.className = 'meta-item';
+    const dt = document.createElement('dt');
+    dt.textContent = `${ui('source')}${ui('colon')}`;
+    const dd = document.createElement('dd');
+    const link = document.createElement('a');
+    link.className = 'source-link';
+    link.href = picture.permalink;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.textContent = 'NASA APOD';
+    dd.append(link);
     item.append(dt, dd);
     els.infoMeta.append(item);
   }
