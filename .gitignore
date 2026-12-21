@@ -1,0 +1,8 @@
+node_modules/
+dist/
+/public/gallery/*
+!/public/gallery/manifest.json
+/nasa_apod/20[0-9][0-9]/
+/public/thumbnails/
+/public/thumbnails-small/
+/public/details/
