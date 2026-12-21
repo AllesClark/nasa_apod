@@ -6,7 +6,7 @@
 
 **示例网站：** [https://ilovecoding.cn/nasa_apod](https://ilovecoding.cn/nasa_apod) —— 个人网站，带宽有限，加载速度可能较慢。
 
-![NASA 每日一图画廊 — 中文界面](screenshots/screenshot_cn.png)
+![NASA 每日一图画廊 — 中文界面](screenshots/screenshot_cn.jpg)
 
 > 英文界面截图见 [README.md](README.md)。
 

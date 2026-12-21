@@ -6,7 +6,7 @@ A full-screen, zoomable gallery for NASA's **Astronomy Picture of the Day (APOD)
 
 **Live demo:** [https://ilovecoding.cn/nasa_apod](https://ilovecoding.cn/nasa_apod) — hosted on a personal site with limited bandwidth, so loading may be slow.
 
-![NASA APOD Viewer — English interface](screenshots/screenshot_en.png)
+![NASA APOD Viewer — English interface](screenshots/screenshot_en.jpg)
 
 > The Chinese interface is shown in [README_CN.md](README_CN.md).
 
