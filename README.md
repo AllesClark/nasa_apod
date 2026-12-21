@@ -4,6 +4,8 @@
 
 A full-screen, zoomable gallery for NASA's **Astronomy Picture of the Day (APOD)**. Browse over 2,000 daily pictures from 2021 to today, filter them by year, and explore each one in high resolution with smooth pan and zoom — in a bilingual English / 简体中文 interface.
 
+**Live demo:** [https://ilovecoding.cn/nasa_apod](https://ilovecoding.cn/nasa_apod) — hosted on a personal site with limited bandwidth, so loading may be slow.
+
 ![NASA APOD Viewer — English interface](screenshots/screenshot_en.png)
 
 > The Chinese interface is shown in [README_CN.md](README_CN.md).

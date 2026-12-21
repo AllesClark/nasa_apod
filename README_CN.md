@@ -4,6 +4,8 @@
 
 一个全屏、可缩放的 NASA **每日天文一图（Astronomy Picture of the Day，APOD）** 画廊。收录 2021 年至今的两千多张每日图片，支持按年份筛选，并可在高分辨率原图上流畅地平移与缩放浏览，界面提供简体中文 / English 双语切换。
 
+**示例网站：** [https://ilovecoding.cn/nasa_apod](https://ilovecoding.cn/nasa_apod) —— 个人网站，带宽有限，加载速度可能较慢。
+
 ![NASA 每日一图画廊 — 中文界面](screenshots/screenshot_cn.png)
 
 > 英文界面截图见 [README.md](README.md)。
