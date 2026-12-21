@@ -194,10 +194,7 @@ python nasa_apod/transform.py
 ## 部署
 
 1. 执行 `npm run build`。
-2. 将 `dist/` 中的全部内容上传到网站目录。站点使用相对路径与 hash 路由，可部署在 `/` 或任意子路径（例如 `/astro/`）下。
-3. 可参考 [`nginx.conf.example`](nginx.conf.example) 中的子路径 Nginx 配置及缓存策略：
-   - `thumbnails/`、`thumbnails-small/`、`assets/` → `Cache-Control: public, max-age=31536000, immutable`
-   - `details/`、`manifest.json` → `Cache-Control: no-cache`
+2. 将 `dist/` 中的全部内容上传到网站目录。站点使用相对路径与 hash 路由，可部署在 `/` 或任意子路径（例如 `/nasa_apod/`）下。
 
 不需要额外的服务端重写规则：作品切换完全通过 `#/日期` 锚点完成。
 

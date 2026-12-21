@@ -194,10 +194,7 @@ What it does:
 ## Deployment
 
 1. Run `npm run build`.
-2. Upload the contents of `dist/` to your web root. The site uses relative paths and hash routing, so it works at `/` or under any sub-path such as `/astro/`.
-3. See [`nginx.conf.example`](nginx.conf.example) for a sub-path Nginx configuration with suitable cache headers:
-   - `thumbnails/`, `thumbnails-small/`, `assets/` → `Cache-Control: public, max-age=31536000, immutable`
-   - `details/`, `manifest.json` → `Cache-Control: no-cache`
+2. Upload the contents of `dist/` to your web root. The site uses relative paths and hash routing, so it works at `/` or under any sub-path such as `/nasa_apod/`.
 
 No server-side rewrite rules are required: picture navigation happens entirely through `#/date` hashes.
 
